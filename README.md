@@ -23,6 +23,8 @@
 ```
 FridgeChef(Root)
 ├───FridgeChef (실제 코드 파일)
+│   ├───Models(데이터베이스 칼럼 구조)
+│   │   └───Ingredient.swift(ingredients_user 테이블 칼럼)
 │   ├───Views
 │   │   └───LoginView.swift(소셜 로그인 화면)
 │   │   └───MainView.swift(로그인 및 비로그인 후 메인 화면)
