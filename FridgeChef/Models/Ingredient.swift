@@ -14,7 +14,7 @@ nonisolated struct Ingredient: Decodable, Identifiable { //Decodable = JSON -> S
     let weight: Double?     // 무게(g), 입력 안 하면 nil
     let count: Int?         // 개수, 입력 안 하면 nil
 
-    // DB 컬럼 이름(snake_case) ↔ Swift 속성 이름(camelCase) 연결 -> camelCase로 이름을 규정하기 위함일 뿐
+    // DB 컬럼 이름(snake_case) ↔ Swift 속성 이름(camelCase) 연결 -> camelCase로 이름을 규정하기 위함
     enum CodingKeys: String, CodingKey {
         case id
         case masterID = "master_id"
