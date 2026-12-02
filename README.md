@@ -23,19 +23,20 @@
 ```
 FridgeChef(Root)
 ├───FridgeChef (실제 코드 파일)
-│   ├───Models(데이터베이스 칼럼 구조)
-│   │   └───Ingredient.swift(ingredients_user 테이블 칼럼)
+│   ├───Models (데이터베이스 칼럼 구조)
+│   │   └───Ingredient.swift (ingredients_user 테이블 칼럼)
 │   ├───Views
-│   │   └───LoginView.swift(소셜 로그인 화면)
-│   │   └───MainView.swift(로그인 및 비로그인 후 메인 화면)
-│   │   └───WelcomeView.swift(앱 실행 후 설명 화면)
-│   │   └───FridgeView.swift(재료 관리 화면)
-│   │   └───RecipeSearchView.swift(레시피 검색 화면)
+│   │   └───LoginView.swift (소셜 로그인 화면)
+│   │   └───MainView.swift (로그인 및 비로그인 후 메인 화면)
+│   │   └───WelcomeView.swift (앱 실행 후 설명 화면)
+│   │   └───FridgeView.swift (재료 관리 화면)
+│   │   └───RecipeSearchView.swift (레시피 검색 화면)
 │   ├───Stores
-│   │   └───SessionStore.swift(사용자의 로그인 상태 저장)
+│   │   └───SessionStore.swift (사용자의 로그인 상태 저장)
 │   ├───Services
-│   │   └───GoogleSignInService.swift(구글 로그인 서비스)
-│   │   └───SupabaseManager.swift (Supabase 객체 생성)   
+│   │   └───GoogleSignInService.swift (구글 로그인 서비스)
+│   │   └───SupabaseManager.swift (Supabase 객체 생성)
+│   │   └───IngredientService.swift (재료 CRUD 기능)
 │   ├───FridgeChefApp.swift (앱 시작점 == main)
 │   └───ContentView.swift (첫 화면 UI)
 ├───FridgeChef.xcodeproj (프로젝트 설정 파일)
@@ -43,7 +44,7 @@ FridgeChef(Root)
 ├───FridgeChefUITests (UI 테스트)
 ├───FridgeChef_ERD.png (ERD 다이어그램)
 ├───FridgeChef_System_architecture.png (시스템 구성도)
-├───Secrets.xcconfig(Project URL, Public Key, etc..)
+├───Secrets.xcconfig (Project URL, Public Key, etc..)
 └───README.md
 ```
 ---
