@@ -32,6 +32,7 @@ FridgeChef(Root)
 │   │   └───FridgeView.swift (재료 관리 화면)
 │   │   └───RecipeSearchView.swift (레시피 검색 화면)
 │   ├───Stores
+│   │   └───IngredientStore.swift (사용자의 재료 정보 메모리로 저장)
 │   │   └───SessionStore.swift (사용자의 로그인 상태 저장)
 │   ├───Services
 │   │   └───GoogleSignInService.swift (구글 로그인 서비스)
