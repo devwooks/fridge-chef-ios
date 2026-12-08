@@ -117,4 +117,5 @@ struct MainView: View {
 #Preview {
     MainView()
         .environment(SessionStore())
+        .environment(IngredientStore())
 }
