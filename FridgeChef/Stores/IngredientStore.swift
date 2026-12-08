@@ -26,7 +26,7 @@ final class IngredientStore {
     // 서버에서 내 재료 전체를 다시 받아 배열을 통째로 교체
     func load() async {
         isLoading = true
-        defer { isLoading = false } // defer 문법은 함수가 끝날 때 반드시 수행하는 함수 (Java의 finally)
+        defer { isLoading = false } // defer 문법은 함수가 끝날 때 반드시 수행하는 구문 (Java의 finally)
         do {
             ingredients = try await IngredientService.fetchAll() // fetchAll() <- DB에서 재료 조회하는 함수
             hasLoaded = true
@@ -92,6 +92,6 @@ final class IngredientStore {
 
     // fetchAll()과 같은 이름순 유지
     private func sortByName() {
-        ingredients.sort { $0.name < $1.name } // Timesort 정렬방식 사용 -> 작은 크기의 배열은 삽입정렬
+        ingredients.sort { $0.name < $1.name } // Timsort 정렬방식 사용 -> 작은 크기의 배열은 삽입정렬
     }
 }

@@ -51,7 +51,7 @@ struct FridgeView: View {
 
     // MARK: - 상태별 화면
 
-    @ViewBuilder // 여러가지 화면을 return 없이 구현 가능
+    @ViewBuilder // if/else로 서로 다른 종류의 화면을 돌려줄 수 있게 함 (body에는 자동 적용)
     private var content: some View {
         if !store.hasLoaded {
             // 아직 한 번도 불러오지 못함 → 로딩 표시
