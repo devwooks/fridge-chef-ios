@@ -30,6 +30,7 @@ FridgeChef(Root)
 │   │   └───MainView.swift (로그인 및 비로그인 후 메인 화면)
 │   │   └───WelcomeView.swift (앱 실행 후 설명 화면)
 │   │   └───FridgeView.swift (재료 관리 화면)
+│   │   └───IngredientFormView.swift (재료 추가, 수정 시트)
 │   │   └───RecipeSearchView.swift (레시피 검색 화면)
 │   ├───Stores
 │   │   └───IngredientStore.swift (사용자의 재료 정보 메모리로 저장)
